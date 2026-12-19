@@ -5,28 +5,28 @@
     <img src="https://raw.githubusercontent.com/nostreka/nostreka/main/docs/assets/nostreka-light-small.svg" height="28" alt="Nostreka">
   </picture>
 </p>
-<p align="center">An open-source browser and self-hosted workspace for working with AI agents.</p>
+<p align="center">AI, domesticated. Your post-chatbot desk.</p>
 <p align="center">
   <a href="https://nostreka.com/">nostreka.com</a> ·
-  <a href="https://github.com/nostreka/nostreka">Desktop browser</a> ·
+  <a href="https://github.com/nostreka/nostreka">Desktop app</a> ·
   <a href="https://github.com/nostreka/nostreka/releases">Releases</a> ·
   <a href="https://github.com/nostreka/nostreka/discussions">Discussions</a>
 </p>
 
 <p align="center">
   <a href="https://nostreka.com/">
-    <img src="https://raw.githubusercontent.com/nostreka/nostreka/main/docs/assets/cover.jpg" width="100%" alt="Nostreka with a Codex conversation next to the web page it is testing.">
+    <img src="https://raw.githubusercontent.com/nostreka/nostreka/main/docs/assets/cover.jpg" width="100%" alt="Nostreka — AI, domesticated. Your post-chatbot desk.">
   </a>
 </p>
 
-[Nostreka](https://nostreka.com/) puts web pages, coding-agent threads, diffs and interactive previews in the same vertical tab bar. Agents run on computers you control using your own provider subscriptions (Codex CLI, Claude Code and more), with optional end-to-end encrypted remote access and no product telemetry.
+[Nostreka](https://nostreka.com/) brings together your own machines, the AI subscriptions you already pay for, a personal assistant, and your real browser. Built on Zen Browser and Firefox, it runs the agent harnesses you already use across Mac and Linux with shared rules and skills, isolated browser tabs, optional end-to-end encrypted remote access, and zero product telemetry.
 
 ## Repositories
 
 | Repository | Description | License |
 | --- | --- | --- |
-| [nostreka/nostreka](https://github.com/nostreka/nostreka) | Desktop browser (built on Zen Browser / Firefox), conversation UI, Tet personal assistant and the `nostreka-ai` host bundle. | MPL-2.0 |
-| [nostreka/seszat](https://github.com/nostreka/seszat) | Self-hosted headless engine and TypeScript SDK for coding agents (unofficial fork of T3 Code). | MIT |
+| [nostreka/nostreka](https://github.com/nostreka/nostreka) | Desktop app (Zen/Firefox), conversation UI, Tet personal assistant and the `nostreka-ai` host runtime. | MPL-2.0 |
+| [nostreka/seszat](https://github.com/nostreka/seszat) | Headless multi-agent engine and TypeScript SDK (unofficial fork of T3 Code). | MIT |
 | [nostreka/connect](https://github.com/nostreka/connect) | Rust device-pairing, WebRTC signaling, encrypted sidebar sync and E2EE relay server. | MPL-2.0 |
 | [nostreka/mobile](https://github.com/nostreka/mobile) | Mobile client (Expo / React Native) for Nostreka AI and Seszat hosts (unofficial fork of T3 Code). | MIT |
 | [nostreka/tasks](https://github.com/nostreka/tasks) | Local-first task ledger (`ntsk` CLI, TUI and MCP server) bundled with Nostreka AI (fork of Kata). | MIT |
