@@ -30,6 +30,7 @@
 | [nostreka/connect](https://github.com/nostreka/connect) | Rust device-pairing, WebRTC signaling, encrypted sidebar sync and E2EE relay server. | MPL-2.0 |
 | [nostreka/mobile](https://github.com/nostreka/mobile) | Mobile client (Expo / React Native) for Nostreka AI and Seszat hosts (unofficial fork of T3 Code). | MIT |
 | [nostreka/tasks](https://github.com/nostreka/tasks) | Local-first task ledger (`ntsk` CLI, TUI and MCP server) bundled with Nostreka AI (fork of Kata). | MIT |
+| [nostreka/wepwawet](https://github.com/nostreka/wepwawet) | Deployment control plane for a few Linux servers with Docker Compose, OpenBao and Caddy, made for people and coding agents. | MIT |
 | [nostreka/homebrew-tap](https://github.com/nostreka/homebrew-tap) | Homebrew Cask for signed, notarized macOS Apple silicon builds. | MPL-2.0 |
 
 ## Try it
